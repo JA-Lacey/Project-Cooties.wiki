@@ -1,1 +1,1 @@
-Welcome to Project Cooties
+Welcome to Project Cooties this resource is currently under construction. Please stay tuned for periodic updates 
