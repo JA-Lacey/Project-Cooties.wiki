@@ -1,7 +1,6 @@
 Welcome to the Project-Cooties wiki!
 
 # Project-Cooties
-## Jake A Lacey
 
 ## Teaching and Training Resources for Genomic Epidemiology and Pathogen Genomics using Fictitious Diseases 
 
