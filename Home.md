@@ -1,3 +1,3 @@
-Welcome to Project Cooties 
+## Welcome to Project Cooties 
 
-This resource is currently under construction. Please stay tuned for periodic updates 
+### This resource is currently under construction. Please stay tuned for periodic updates 
